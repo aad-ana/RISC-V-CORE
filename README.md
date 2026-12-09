@@ -2,8 +2,6 @@
 
 A 32-bit single-cycle processor implementing a subset of the RISC-V RV32I instruction set, written in Verilog and simulated in Xilinx Vivado. Every instruction completes in one clock cycle: fetch, decode, execute, memory access and write-back all happen between two clock edges.
 
-This is the first stage of a larger project. A 5-stage pipelined version (IF, ID, EX, MEM, WB) is planned as the next step.
-
 ## Supported Instructions
 
 | Type | Instructions |
