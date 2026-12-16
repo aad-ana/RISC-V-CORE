@@ -73,9 +73,3 @@ A 32-bit single-cycle processor implementing a subset of the RISC-V RV32I instru
 
 The test program (21 instructions) uses every supported instruction: it sets up registers with `addi`, combines them with `or`, `and`, `add`, `slt` and `sub`, exercises `beq` in both taken and not-taken cases, stores and loads with `sw` and `lw`, and finishes with a `jal` and a final store. It ends in an infinite loop (`beq` to itself).
 
-## References
-
-- Harris & Harris, *Digital Design and Computer Architecture: RISC-V Edition*
-- Patterson & Hennessy, *Computer Organization and Design: RISC-V Edition*
-- [RISC-V ISA Specification](https://riscv.org/technical/specifications/)
-
