@@ -59,3 +59,7 @@ Pipeline registers between the stages hold the data and control signals for each
 | `src/building_blocks.v` | Muxes, adders and flip-flops |
 | `tb/testbench.v` | Testbench that drives clock and reset |
 | `programs/riscvtest.mem` | Test program loaded into instruction memory |
+
+## Test Program
+
+The test program (25 instructions) uses every supported instruction: it sets up registers with `addi`, combines them with `add` and `sub`, exercises `beq` in both taken and not-taken cases, stores and loads with `sw` and `lw`, and finishes with a `jal` and a final store.  Because it contains back-to-back dependent instructions, it also exercises the hazard unit. 
