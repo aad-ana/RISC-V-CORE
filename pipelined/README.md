@@ -36,7 +36,3 @@ A 32-bit 5-stage pipelined processor implementing a subset of RISC-V RV32I, writ
 | `src/memories.v`, `building_blocks.v` | Memories and basic components |
 | `tb/testbench.v` | Testbench |
 | `programs/riscvtest.mem` | Test program |
-
-## Running the Simulation
-
-In Vivado, add `src/` as design sources and `tb/testbench.v` as the simulation top, add `programs/riscvtest.mem` as a simulation source, then run behavioral simulation.
